@@ -1,0 +1,4 @@
+repository "study@tj_reacom@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
